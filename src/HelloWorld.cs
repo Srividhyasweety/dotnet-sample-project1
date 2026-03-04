@@ -27,7 +27,7 @@ namespace MyApp
 
 
             Console.WriteLine("Hello, World!");
-
+            Console.WriteLine("Hii");
             double x = 1.234;
             double y = 4.321;
             Logger.Debug("calling Library.MyMath.Add(x, y) with x={0} and y={1} ...", x, y);
